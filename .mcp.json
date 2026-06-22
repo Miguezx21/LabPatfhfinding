@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "unity-mcp": {
+      "type": "stdio",
+      "command": "C:\\Users\\migue_j02x6cs\\Downloads\\unity-mcp-master\\unity-mcp-master\\Python\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\migue_j02x6cs\\Downloads\\unity-mcp-master\\unity-mcp-master\\Python\\server.py"]
+    }
+  }
+}
